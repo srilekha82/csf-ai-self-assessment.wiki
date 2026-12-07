@@ -6,17 +6,42 @@ For technical people who run the tool, maintain its question banks, or change it
 [Getting started](Getting-started).
 
 ## What it is
-_To fill: 3 lines. Intake → one questionnaire (CSF 2.0, AI RMF 1.0, External AI). Not an official assessment._
+A self-assessment for cybersecurity and AI. A short intake about an organisation produces one questionnaire
+(`questionnaire_<org>.xlsx`) with three question sheets: **NIST CSF 2.0**, **NIST AI RMF 1.0** (scoped by how the
+organisation uses AI) and **External AI** (what AI outside the organisation changes; every organisation gets it). It is
+a self-check, not an official assessment.
+
+Questions are never written during a client run. They are prepared once, checked, and stored in **question banks**;
+each run only picks from them by fixed rules.
 
 ## Stages and status
-_To fill: bank building → Stage 1 questionnaire (built) → Stage 2 answers and profiles (next) → Stage 3 reports (later);
-link `TODO.md`._
+| Stage | What | Status |
+|---|---|---|
+| Bank building | CSF banks from CISA's CSET; AI RMF and External AI banks written by agents, checked by a second agent, reviewed by a person | Built; rebuilt when a source changes or a bank passes its age limit |
+| 1. Questionnaire | Intake → one workbook for the control owners | Built |
+| 2. Answers → profiles | The answered workbook → a CSF and an AI RMF profile spreadsheet with maturity and priority | Next |
+| 3. Reports | One report per profile | Later |
+
+The plan and what is left: [`TODO.md`](https://github.com/srilekha82/csf-ai-self-assessment/blob/main/TODO.md).
 
 ## I want to…
-_To fill: one line per task → the page that answers it. Also what `/how-to` reads._
+In Claude Code, `/how-to` lists every command, and `/how-to <question>` answers from this table and the one page it
+points to.
 
 | I want to… | Page |
 |---|---|
-| _e.g. make a questionnaire for a client_ | [Making a questionnaire](Making-a-questionnaire) |
-| _e.g. change a rule, a limit or a wording_ | [Making changes](Making-changes) |
-| _e.g. know what a term means_ | [Glossary](Glossary) |
+| Set up and make my first questionnaire | [Getting started](Getting-started) |
+| Make a questionnaire for a client, or redo one sheet | [Making a questionnaire](Making-a-questionnaire) |
+| Know what is in the workbook: sheets, columns, intake questions | [The questionnaire](The-questionnaire) |
+| Understand how the parts fit and the principles behind them | [Architecture](Architecture) |
+| Know where the CSF questions come from and what certifications change | [CSF track](CSF-track) |
+| Understand AI areas, the mapping and the AI RMF banks | [AI RMF model](AI-RMF-model) |
+| Know what External AI is and why it covers what it covers | [External AI](External-AI) |
+| Rebuild the CSF banks | [Building the CSF banks](Building-the-CSF-banks) |
+| Map the AI areas, rebuild the AI RMF or External AI banks | [Building the AI banks](Building-the-AI-banks) |
+| Review or edit the mapping, questions or threats in Excel | [Review sheets](Review-sheets) |
+| Change a rule, a limit, a menu, a wording or a prompt | [Making changes](Making-changes) |
+| Find a file, or know what a run folder holds | [Where things live](Where-things-live) |
+| See what happened in a run or build, and who decided | [Audit and traceability](Audit-and-traceability) |
+| Check whether the wiki still matches the code | [Making changes](Making-changes#keeping-the-wiki-in-step) |
+| Know what a term means | [Glossary](Glossary) |
