@@ -33,6 +33,7 @@ points to.
 | Set up and make my first questionnaire | [Getting started](Getting-started) |
 | Make a questionnaire for a client, or redo one sheet | [Making a questionnaire](Making-a-questionnaire) |
 | Know what is in the workbook: sheets, columns, intake questions | [The questionnaire](The-questionnaire) |
+| Ask a client's AI inputs before the workbook is prefilled | [Prefilling the questionnaire](Prefilling) |
 | Understand how the parts fit and the principles behind them | [Architecture](Architecture) |
 | Know where the CSF questions come from and what certifications change | [CSF track](CSF-track) |
 | Understand AI areas, the mapping and the AI RMF banks | [AI RMF model](AI-RMF-model) |
