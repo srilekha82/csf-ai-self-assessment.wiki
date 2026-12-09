@@ -6,6 +6,7 @@
 - [Making a questionnaire](Making-a-questionnaire)
 - [The questionnaire](The-questionnaire)
 - [Prefilling the questionnaire](Prefilling)
+- [Checking the answers](Checking-the-answers)
 
 **Understand**
 - [Architecture](Architecture)
