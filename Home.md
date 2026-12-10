@@ -30,6 +30,7 @@ points to.
 
 | I want to… | Page |
 |---|---|
+| Run a client from intake to reports, step by step | [Running a client end to end](Running-a-client) |
 | Set up and make my first questionnaire | [Getting started](Getting-started) |
 | Make a questionnaire for a client, or redo one sheet | [Making a questionnaire](Making-a-questionnaire) |
 | Know what is in the workbook: sheets, columns, intake questions | [The questionnaire](The-questionnaire) |

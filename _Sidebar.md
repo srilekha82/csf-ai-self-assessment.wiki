@@ -3,6 +3,7 @@
 - [Getting started](Getting-started)
 
 **Use**
+- [Running a client end to end](Running-a-client)
 - [Making a questionnaire](Making-a-questionnaire)
 - [The questionnaire](The-questionnaire)
 - [Prefilling the questionnaire](Prefilling)
