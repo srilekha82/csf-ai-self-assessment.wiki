@@ -7,6 +7,8 @@
 - [The questionnaire](The-questionnaire)
 - [Prefilling the questionnaire](Prefilling)
 - [Checking the answers](Checking-the-answers)
+- [Scoring](Scoring)
+- [Reports](Reports)
 
 **Understand**
 - [Architecture](Architecture)
