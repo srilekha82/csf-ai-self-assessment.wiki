@@ -34,7 +34,7 @@ points to.
 | Set up and make my first questionnaire | [Getting started](Getting-started) |
 | Make a questionnaire for a client, or redo one sheet | [Making a questionnaire](Making-a-questionnaire) |
 | Know what is in the workbook: sheets, columns, intake questions | [The questionnaire](The-questionnaire) |
-| Prefill a client's workbook from its SoA and answers, or know which SoA files are read | [Prefilling the questionnaire](Prefilling) |
+| Prefill a client's workbook from its SoA, or know which SoA files are read | [Prefilling the questionnaire](Prefilling) |
 | Merge the copies teams filled, check the workbook and list what each team still has to answer | [Checking the answers](Checking-the-answers) |
 | Score the answers into the CSF and AI RMF profiles: levels, priority, targets | [Scoring](Scoring) |
 | Make the reports: summary page, heatmap, roadmap | [Reports](Reports) |
