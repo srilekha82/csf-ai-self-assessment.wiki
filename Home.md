@@ -46,6 +46,8 @@ points to.
 | Rebuild the CSF banks | [Building the CSF banks](Building-the-CSF-banks) |
 | Map the AI areas, rebuild the AI RMF or External AI banks | [Building the AI banks](Building-the-AI-banks) |
 | Review or edit the mapping, questions or threats in Excel | [Review sheets](Review-sheets) |
+| Draft or redraft the AI RMF rows with agents, review what fails, or add a harness | [Harnesses](Harnesses) |
+| Measure an evaluator (a changed prompt, a new model) on its eval set | [Harnesses](Harnesses#eval-sets) |
 | Change a rule, a limit, a menu, a wording or a prompt | [Making changes](Making-changes) |
 | Change what the prefill puts on which row | [Making changes](Making-changes#changing-the-prefill) |
 | Find a file, or know what a run folder holds | [Where things live](Where-things-live) |
